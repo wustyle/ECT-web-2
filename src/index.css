@@ -1,0 +1,68 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  body {
+    @apply bg-warmwhite text-navy font-sans;
+  }
+
+  ::selection {
+    @apply bg-copper text-white;
+  }
+}
+
+@layer components {
+  .container-content {
+    @apply mx-auto w-full max-w-content px-5 sm:px-8;
+  }
+
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 bg-copper-400 px-7 py-3.5 text-sm font-semibold text-white transition-colors duration-200 hover:bg-copper-500 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-copper-400;
+  }
+
+  .btn-secondary {
+    @apply inline-flex items-center justify-center gap-2 border border-white/25 px-7 py-3.5 text-sm font-semibold text-white transition-colors duration-200 hover:border-copper-400 hover:text-copper-300 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-copper-300;
+  }
+
+  .btn-secondary-dark {
+    @apply inline-flex items-center justify-center gap-2 border border-navy-900/25 px-7 py-3.5 text-sm font-semibold text-navy-900 transition-colors duration-200 hover:border-copper-400 hover:text-copper-500 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-copper-400;
+  }
+
+  .eyebrow {
+    @apply flex items-center gap-3 text-xs font-semibold uppercase tracking-[0.22em] text-copper-500;
+  }
+
+  .eyebrow::before {
+    content: '';
+    @apply block h-px w-8 bg-copper-400;
+  }
+
+  .eyebrow-center {
+    @apply justify-center;
+  }
+
+  .eyebrow-center::after {
+    content: '';
+    @apply block h-px w-8 bg-copper-400;
+  }
+
+  .section-dark {
+    @apply bg-navy-900 text-white;
+  }
+
+  .card-light {
+    @apply border border-lightgrey bg-white;
+  }
+
+  .grid-overlay {
+    background-image: linear-gradient(#f7f8fa 1px, transparent 1px),
+      linear-gradient(90deg, #f7f8fa 1px, transparent 1px);
+    background-size: 48px 48px;
+  }
+}
